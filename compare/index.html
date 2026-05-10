@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>쿠키 어드벤처 - v1 vs v2 비교</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Apple SD Gothic Neo', 'Pretendard', system-ui, sans-serif;
+      background: linear-gradient(135deg, #fde68a 0%, #ff7eb9 100%);
+      min-height: 100vh;
+      padding: 20px;
+      color: #3a2a1a;
+    }
+    .header {
+      text-align: center;
+      padding: 24px 16px 12px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .header h1 {
+      font-size: clamp(28px, 8vw, 44px);
+      color: white;
+      text-shadow: 3px 3px 0 #c4283f, -1px -1px 0 #3a2a1a, 1px -1px 0 #3a2a1a, -1px 1px 0 #3a2a1a, 1px 1px 0 #3a2a1a;
+      margin-bottom: 8px;
+    }
+    .header p {
+      font-size: 16px;
+      color: #3a2a1a;
+      background: rgba(255, 255, 255, 0.7);
+      display: inline-block;
+      padding: 8px 16px;
+      border-radius: 12px;
+      margin-top: 8px;
+    }
+    .cards {
+      display: flex;
+      gap: 20px;
+      max-width: 1000px;
+      margin: 30px auto;
+      flex-wrap: wrap;
+    }
+    .card {
+      flex: 1;
+      min-width: 300px;
+      background: white;
+      border-radius: 24px;
+      padding: 28px 22px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      border: 4px solid #b8865a;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); }
+    .card.v1 { border-color: #4a7bd6; }
+    .card.v2 { border-color: #ff6fb5; }
+    .badge {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      color: white;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    .card.v1 .badge { background: #4a7bd6; }
+    .card.v2 .badge { background: #ff6fb5; }
+    .card h2 {
+      font-size: 28px;
+      margin-bottom: 6px;
+      padding-right: 60px;
+    }
+    .subtitle {
+      color: #5a4a3a;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+    .features { list-style: none; padding: 0; margin-bottom: 20px; }
+    .features li {
+      padding: 8px 12px;
+      margin-bottom: 6px;
+      background: #fff5e6;
+      border-radius: 10px;
+      font-size: 14px;
+      line-height: 1.4;
+    }
+    .features li.new {
+      background: #fff0d5;
+      border-left: 4px solid #ff6fb5;
+    }
+    .play-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      padding: 18px;
+      border-radius: 14px;
+      color: white;
+      text-decoration: none;
+      font-size: 22px;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      box-shadow: 0 4px 0 rgba(0, 0, 0, 0.15);
+      transition: transform 0.1s;
+    }
+    .v1 .play-btn { background: #4a7bd6; }
+    .v2 .play-btn { background: #ff6fb5; }
+    .play-btn:active { transform: translateY(2px); box-shadow: 0 2px 0 rgba(0, 0, 0, 0.15); }
+    .footer {
+      text-align: center;
+      color: #fff5e6;
+      font-size: 14px;
+      margin-top: 40px;
+      padding: 20px;
+      text-shadow: 1px 1px 0 #3a2a1a;
+    }
+    .credit {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.85);
+      color: #3a2a1a;
+      text-shadow: none;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-weight: bold;
+    }
+    @media (max-width: 600px) {
+      .cards { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>🍪 쿠키 어드벤처</h1>
+    <p>두 버전을 비교하면서 플레이해보세요!</p>
+  </div>
+
+  <div class="cards">
+    <div class="card v1">
+      <div class="badge">1차</div>
+      <h2>v1 원본</h2>
+      <div class="subtitle">처음 만든 1차 버전 (2026-05-10 오전)</div>
+      <ul class="features">
+        <li>🍪 14종 둥근 쿠키 캐릭터</li>
+        <li>⚔️ 1명 단독 전투 (가상 조이스틱)</li>
+        <li>🗺️ 3챕터 18스테이지</li>
+        <li>🏪 상점 + 강화 + 인벤토리</li>
+        <li>🎨 커스텀 쿠키 메이커</li>
+      </ul>
+      <a class="play-btn" href="../">▶ v1 플레이</a>
+    </div>
+
+    <div class="card v2">
+      <div class="badge">2차 NEW</div>
+      <h2>v2 업데이트</h2>
+      <div class="subtitle">수찬이 피드백 반영 (2026-05-10 오후)</div>
+      <ul class="features">
+        <li class="new">🍪 진저브레드 모양 캐릭터 (재생성)</li>
+        <li class="new">🛡️ 5명 파티 + 직업(탱커/딜러/힐러)</li>
+        <li class="new">🤖 자동 사냥 모드 (토글)</li>
+        <li class="new">⚡ 적이 능동적으로 공격</li>
+        <li class="new">🎰 스킨 뽑기 + 등장 퍼포먼스</li>
+        <li class="new">📜 스크롤 가능한 메뉴 (잘림 해결)</li>
+        <li class="new">💃 전진/쓰러지는 모션</li>
+        <li class="new">📦 쿠키 작아짐 (잘림 해결)</li>
+      </ul>
+      <a class="play-btn" href="../v2/">▶ v2 플레이</a>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="credit">🎨 Game Designer: Kim Suchan (10세) 🍪</div>
+  </div>
+</body>
+</html>
