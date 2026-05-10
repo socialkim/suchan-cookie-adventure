@@ -1,0 +1,19 @@
+{
+  "name": "쿠키 어드벤처 - 김수찬의 모험",
+  "short_name": "쿠키 어드벤처",
+  "description": "김수찬이 디자인한 액션 RPG 게임! 과일 쿠키들과 함께 비스트 마을의 모험을 떠나봐요.",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#fde68a",
+  "theme_color": "#ff6fb5",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "assets/cookies/suchan.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
