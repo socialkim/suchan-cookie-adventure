@@ -1,6 +1,6 @@
 // 쿠키 어드벤처 v3 - 서비스 워커 (오프라인 캐싱)
 // 전략: HTML은 네트워크 우선 (업데이트 빠른 반영), 에셋은 캐시 우선
-const CACHE_VERSION = 'cookie-adventure-v3-1';
+const CACHE_VERSION = 'cookie-adventure-v3-2';
 const CORE = [
   './',
   './index.html',
