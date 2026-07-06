@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>쿠키 어드벤처 - v1 vs v2 비교</title>
+  <title>쿠키 어드벤처 - 버전 비교 (v1 · v2 · v3)</title>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
@@ -56,6 +56,7 @@
     .card:hover { transform: translateY(-4px); }
     .card.v1 { border-color: #4a7bd6; }
     .card.v2 { border-color: #ff6fb5; }
+    .card.v3 { border-color: #ffb300; box-shadow: 0 10px 34px rgba(255, 140, 0, 0.45); }
     .badge {
       position: absolute;
       top: 14px;
@@ -68,6 +69,7 @@
     }
     .card.v1 .badge { background: #4a7bd6; }
     .card.v2 .badge { background: #ff6fb5; }
+    .card.v3 .badge { background: #ff8c00; }
     .card h2 {
       font-size: 28px;
       margin-bottom: 6px;
@@ -107,6 +109,7 @@
     }
     .v1 .play-btn { background: #4a7bd6; }
     .v2 .play-btn { background: #ff6fb5; }
+    .v3 .play-btn { background: #ff8c00; }
     .play-btn:active { transform: translateY(2px); box-shadow: 0 2px 0 rgba(0, 0, 0, 0.15); }
     .footer {
       text-align: center;
@@ -152,7 +155,7 @@
     </div>
 
     <div class="card v2">
-      <div class="badge">2차 NEW</div>
+      <div class="badge">2차</div>
       <h2>v2 업데이트</h2>
       <div class="subtitle">수찬이 피드백 반영 (2026-05-10 오후)</div>
       <ul class="features">
@@ -166,6 +169,25 @@
         <li class="new">📦 쿠키 작아짐 (잘림 해결)</li>
       </ul>
       <a class="play-btn" href="../v2/">▶ v2 플레이</a>
+    </div>
+
+    <div class="card v3">
+      <div class="badge">3차 NEW ✨</div>
+      <h2>v3 대격변</h2>
+      <div class="subtitle">화면·그래픽·게임성 전면 리메이크 (2026-07-06)</div>
+      <ul class="features">
+        <li class="new">📱 화면 꽉 참! 기기 비율 자동 맞춤 (배율 해결)</li>
+        <li class="new">🎨 전체 그래픽 36장 고품질 재생성 + 타이틀 일러스트</li>
+        <li class="new">🌊 웨이브 전투 + 🌈 피버 게이지 + 콤보/크리티컬</li>
+        <li class="new">🎯 파티원 5명 각자 스킬 버튼 (수동 발동 보너스!)</li>
+        <li class="new">👹 보스 분노 페이즈 + 부하 소환 + 강공격 경고</li>
+        <li class="new">🏞️ 챕터4 "호수의 비밀" — 광장·호수·분수 (수찬이 아이디어)</li>
+        <li class="new">🍋 신규 쿠키 3종 + 적 2종 + 보스 "오염된 분수 정령"</li>
+        <li class="new">⭐ 스테이지 별 3개 평가 + 🎁 일일 보상</li>
+        <li class="new">🎵 배경음악 7곡 (코드로 작곡한 BGM!)</li>
+        <li class="new">💾 v2 저장 데이터 자동 이어받기</li>
+      </ul>
+      <a class="play-btn" href="../v3/">▶ v3 플레이</a>
     </div>
   </div>
 
