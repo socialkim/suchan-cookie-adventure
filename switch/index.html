@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <base href="../v3/">
+  <title>수찬이의 쿠키 어드벤처 · 스위치 브라우저 실험</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; background: #251a36; color: #fff5e6; font-family: 'Malgun Gothic', sans-serif; }
+    #launcher { max-width: 950px; margin: auto; padding: 28px; }
+    .eyebrow { color: #ffd24a; font-size: 15px; }
+    h1 { margin: 12px 0; font-size: 32px; }
+    p { line-height: 1.6; }
+    .box { background: #3b2d4c; border-radius: 12px; padding: 16px 20px; margin: 16px 0; }
+    .note { color: #e4d6ed; font-size: 15px; }
+    #checks { line-height: 1.7; padding-left: 22px; }
+    button, .link { display: inline-block; font: bold 20px 'Malgun Gothic', sans-serif; border: 0; border-radius: 12px; background: #ffd24a; color: #30213d; padding: 14px 24px; cursor: pointer; text-decoration: none; }
+    button:disabled { background: #847b8a; cursor: default; }
+    .link { background: #fff5e6; font-size: 16px; margin-left: 12px; }
+    #game { display: none; position: fixed; inset: 0; width: 100vw; height: 100vh; align-items: center; justify-content: center; }
+    #game canvas { touch-action: none; display: block; }
+    #loading { position: fixed; top: 40%; width: 100%; text-align: center; font-size: 23px; }
+    #problem { display: none; position: fixed; z-index: 2000; left: 4%; right: 4%; top: 10%; background: #fff5e6; color: #3a2a1a; border: 3px solid #e25b69; border-radius: 12px; padding: 18px; overflow-wrap: break-word; }
+    #play-note { display: none; position: fixed; z-index: 999; left: 8px; top: 8px; max-width: 170px; font-size: 12px; line-height: 1.5; pointer-events: none; }
+    @media(max-width: 700px) { #play-note { top: auto; bottom: 2px; max-width: none; font-size: 10px; } }
+  </style>
+</head>
+<body>
+  <main id="launcher">
+    <div class="eyebrow">COOKIE ADVENTURE · BROWSER EXPERIMENT</div>
+    <h1>수찬이의 쿠키 어드벤처</h1>
+    <p>스위치 1의 네트워크 로그인 창에서 실행 가능성을 확인하는 <strong>실험용 웹 버전</strong>입니다.<br>닌텐도 공식 게임이나 설치 파일이 아니며, 스위치 실기기 검증은 아직 하지 않았습니다.</p>
+    <div class="box">
+      <strong>먼저 알아두세요</strong>
+      <p>휴대 모드에서 화면을 터치해 조작하세요. 조이콘 버튼 조작은 지원을 확인하지 못했습니다.<br>SwitchBru 운영자 안내에 따르면 약 20분 후 브라우저가 닫힙니다. 창을 다시 열어야 합니다.<br>저장은 실험용으로 별도 관리되며, 브라우저를 닫은 뒤에도 남는지는 실기기에서 확인해야 합니다.</p>
+    </div>
+    <ul id="checks"><li>브라우저 기능을 확인하고 있습니다…</li></ul>
+    <p id="status" role="status">확인이 끝나면 시작 버튼을 누르세요.</p>
+    <button id="start" disabled>실험 버전 시작</button>
+    <a class="link" href="./">기존 v3 열기</a>
+    <p class="note">실행 실패 시 아래 진단 정보와 오류 문구를 알려주세요. 기본 검사를 통과해도 게임 실행을 보장하지는 않습니다.</p>
+    <p id="details" class="note"></p>
+    <noscript><p>자바스크립트가 꺼져 있어 게임을 실행할 수 없습니다.</p></noscript>
+  </main>
+  <div id="game"><div id="loading">쿠키 모험을 불러오는 중…</div></div>
+  <div id="play-note">실험용 · 화면 터치로 조작<br>약 20분 후 창이 닫힐 수 있어요.</div>
+  <div id="problem" role="alert"><strong>이 브라우저에서 실행을 멈췄어요.</strong><p id="error-text"></p><p>오류 문구를 알려주시면 다음 수정에 활용할 수 있습니다.</p><button onclick="location.reload()">다시 확인</button></div>
+  <script src="../switch/launcher.js"></script>
+</body>
+</html>
